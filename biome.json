@@ -16,7 +16,20 @@
     "lineWidth": 120,
     "lineEnding": "lf"
   },
-  "linter": { "enabled": true },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "nursery": {
+        "useConsistentTestIt": {
+          "level": "error",
+          "options": {
+            "function": "test",
+            "withinDescribe": "test"
+          }
+        }
+      }
+    }
+  },
   "css": {
     "parser": {
       "tailwindDirectives": true
